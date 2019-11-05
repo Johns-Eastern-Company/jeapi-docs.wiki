@@ -23,4 +23,4 @@ If all goes well, you should receive a lengthy JSON response like the following 
 JWTs expire within 5 minutes. It is best practice to request a new token with each call to ensure your request isn't rejected due to an expired token.
 
 <br><br/>
-If you have any issues with authentication, see the [troubleshooting wiki page](https://github.com/JECO/jeapi/wiki/Troubleshooting).
+If you have any issues with authentication, see the [troubleshooting wiki page](https://github.com/JECO/jeapi-docs/wiki/Troubleshooting).
