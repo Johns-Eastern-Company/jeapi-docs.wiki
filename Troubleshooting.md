@@ -17,7 +17,7 @@ To quote the wiki on the `/status` endpoint:
 
 If the server is up, do the following:
 1. Make sure that your credentials are entered in properly. 
-2. Ensure you're using the JWT before it expires (see the [authentication page](https://github.com/JECO/jeapi/wiki/Authentication) for more information on JWT expiration).
+2. Ensure you're using the JWT before it expires (see the [authentication page](https://github.com/JECO/jeapi-docs/wiki/Authentication) for more information on JWT expiration).
 3. Ensure your syntax is correct (if you're sending cURL commands from Windows, you'll need to escape certain characters or payloads).
 
 If you've followed the steps above, your credentials may be invalid and you should contact the [Johns Eastern Helpdesk](https://je.zendesk.com/hc/en-us/requests/new) for assistance.
