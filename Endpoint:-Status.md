@@ -11,4 +11,4 @@ If the server is up, you'll receive the following message:
 {"message": ["JEAPI is up."]}
 ```
 You can also simply navigate to this endpoint ([click here](https://je-api.com/)) in your browser to see if the server is up.
-See the [troubleshooting page](https://github.com/JECO/jeapi/wiki/Troubleshooting) for further help.
+See the [troubleshooting page](https://github.com/JECO/jeapi-docs/wiki/Troubleshooting) for further help.
