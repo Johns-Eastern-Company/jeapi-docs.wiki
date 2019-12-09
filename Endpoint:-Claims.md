@@ -25,12 +25,16 @@ The following fields are returned for each row in the result set.
 * catastrophe_text
 * claim_number
 * claim_status
-* company_name
+* company_name_1
+* company_name_2
+* company_name_3
+* company_name_4
+* company_name_5
+* company_name_6
 * controlling_state
 * in_hearing
 * line_of_business
 * lost_time
-* low_company_name
 * medical_manager
 * nurse_case_manager
 * other_claim_number
@@ -38,6 +42,7 @@ The following fields are returned for each row in the result set.
 * party_status
 * payroll_state
 * supervisor
+* syndicate_name
 * team_assistant
 * utc_birth_date
 * utc_closed_date
