@@ -15,7 +15,7 @@ However, you may run this example above and find the server responds with an err
 ```
 So you'll need to provide at least one non-default argument. See examples for more.
 ### Dates
-All dates must be in format `YYYYMMDD`. Additionally, dates and times are in UTC format and are returned as [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) strings.
+All dates must be in format `YYYYMMDD`. Dates are the check dates for this endpoint. Additionally, dates and times are in UTC format and are returned as [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) strings.
 ### Examples
 Retrieve the check data for a specific claim.
 ```
