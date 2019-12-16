@@ -11,6 +11,7 @@
       <li><a href="https://github.com/JECO/jeapi-docs/wiki/Endpoint:-Checks">Checks</a></li>
       <li><a href="https://github.com/JECO/jeapi-docs/wiki/Endpoint:-Claims">Claims</a></li>
       <li><a href="https://github.com/JECO/jeapi-docs/wiki/Endpoint:-Notes">Notes</a></li>
+      <li><a href="https://github.com/JECO/jeapi-docs/wiki/Endpoint:-Reserves">Reserves</a></li>
     </ul>
   <li><a href="https://github.com/JECO/jeapi-docs/wiki/Troubleshooting">Troubleshooting</a></li>
   <li><a href="https://github.com/JECO/jeapi-docs/wiki/Bugs-and-Features">Bugs and Features</a></li>
