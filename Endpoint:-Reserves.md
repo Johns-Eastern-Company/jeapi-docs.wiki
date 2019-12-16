@@ -1,4 +1,4 @@
-The `/reserves` endpoint requires at least one argument but takes up to three. It is very similar to the `checks` returns reserve data based on the arguments provided.
+The `/reserves` endpoint requires at least one argument but takes up to three. It is very similar to the [`checks`](https://github.com/JECO/jeapi-docs/wiki/Endpoint:-Checks) endpoint in syntax. It returns reserve data based on the arguments provided.
 ```
 /reserves/<from_date>/<to_date>/<claim_num>.json
 ```
