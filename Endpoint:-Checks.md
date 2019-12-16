@@ -17,6 +17,7 @@ So you'll need to provide at least one non-default argument. See examples for mo
 ### Dates
 All dates must be in format `YYYYMMDD`. Additionally, dates and times are in UTC format and are returned as [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) strings.
 ### Examples
+Retrieve the check data for a specific claim.
 ```
 /checks/false/false/012345.json
 ```
