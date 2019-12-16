@@ -15,7 +15,7 @@ However, you may run this example above and find the server responds with an err
 ```
 So you'll need to provide at least one non-default argument. See examples for more.
 ### Dates
-All dates must be in format `YYYYMMDD`. Dates are the check dates for this endpoint. 
+All dates must be in format `YYYYMMDD`. Dates are the claims' loss dates for this endpoint. 
 ### Examples
 Retrieve the reserve data for a specific claim.
 ```
