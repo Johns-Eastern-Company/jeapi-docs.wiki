@@ -21,7 +21,7 @@ The following fields are returned for each row in the result set.
 * accident_description
 * accident_location
 * adjuster
-* catastrophe
+* catastrophe_code
 * catastrophe_text
 * claim_number
 * claim_status
