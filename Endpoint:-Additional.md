@@ -19,6 +19,7 @@ The following fields are returned for each row in the result set.
 * insured_county
 * insured_state
 * insured_zip_code
+* loss_causation
 * loss_cause_code
 * other_claim_number
 * policy_begin_date
